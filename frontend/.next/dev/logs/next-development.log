@@ -1,0 +1,4 @@
+[11:56:25.726] Server  ERROR   ⨯ Error: ENOENT: no such file or directory, open '/Users/s.mattar/Desktop/sometranslationtool/frontend/.next/dev/server/app/_not-found/page/build-manifest.json'
+[11:56:25.749] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/Users/s.mattar/Desktop/sometranslationtool/frontend/app'
+[11:56:25.750] Server  ERROR   ⨯ "unhandledRejection:" Error: ENOENT: no such file or directory, scandir '/Users/s.mattar/Desktop/sometranslationtool/frontend/app'
+[11:56:25.751] Server  ERROR   ⨯ "unhandledRejection: " Error: ENOENT: no such file or directory, scandir '/Users/s.mattar/Desktop/sometranslationtool/frontend/app'
